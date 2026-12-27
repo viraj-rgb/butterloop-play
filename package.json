@@ -1,0 +1,30 @@
+{
+  "name": "backbench",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test test.mjs duo.test.mjs",
+    "build": "vite build --base=./",
+    "start": "node server.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "canvas-confetti": "^1.9.4",
+    "lucide-react": "^1.94.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4",
+    "wrangler": "^4.176.0"
+  },
+  "type": "module",
+  "private": true
+}

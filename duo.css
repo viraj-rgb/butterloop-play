@@ -1,0 +1,198 @@
+.know {
+  --tone: #2a5a9c;
+  --soft: #e2eeff;
+}
+.sync {
+  --tone: #7d5a00;
+  --soft: #fff0bd;
+}
+.never {
+  --tone: #8a3a8c;
+  --soft: #fbe6fb;
+}
+.clue {
+  --tone: #1c6577;
+  --soft: #dcf3f8;
+}
+.meld {
+  --tone: #474ba9;
+  --soft: #e6e7ff;
+}
+.bluff {
+  --tone: #6d4c38;
+  --soft: #f5e8dc;
+}
+.deckTitle {
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  color: var(--muted);
+  margin: 24px 0 -8px;
+}
+.match .ask {
+  text-align: center;
+  margin: 22px 0 12px;
+  font-size: 21px;
+}
+.sides {
+  display: grid;
+  gap: 12px;
+}
+.sides .option {
+  min-height: 92px;
+  justify-content: center;
+  text-align: center;
+  font: 850 21px/1.25 var(--h);
+  letter-spacing: -0.02em;
+  border-radius: 22px;
+}
+.sides button.option:first-child {
+  background: var(--soft);
+  border-color: transparent;
+  color: var(--tone);
+}
+.sides button.option:last-child {
+  background: var(--tone);
+  border-color: transparent;
+  color: #fff;
+}
+.sides .static {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(54px, 1fr));
+  gap: 8px;
+}
+.counts .option {
+  justify-content: center;
+  font-weight: 800;
+}
+.option.static {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  border-radius: 15px;
+  opacity: 0.72;
+}
+.option.static.hit {
+  opacity: 1;
+  background: var(--soft);
+  border-color: var(--tone);
+}
+.people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin-left: auto;
+  font:
+    700 13px/1.3 "Plus Jakarta Sans Variable",
+    sans-serif;
+  letter-spacing: 0;
+}
+.sides .people {
+  margin: 0;
+  justify-content: center;
+}
+.people > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.people .portrait {
+  width: 28px;
+}
+.pair {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.pair i {
+  color: var(--tone);
+  font-style: normal;
+}
+.path,
+.clueLog {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.path li {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  align-items: center;
+  gap: 8px;
+}
+.path li span:not(.portrait) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.path .portrait {
+  width: 28px;
+}
+.clueLog li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  padding: 11px 15px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.clueLog b {
+  margin-right: auto;
+}
+.clueLog span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.clueLog .ok {
+  color: #2f7257;
+  font-weight: 750;
+}
+.clueLog .miss {
+  color: var(--muted);
+}
+.bluffForm label {
+  margin: 14px 0 0;
+}
+.bluffForm .lie {
+  color: var(--tone);
+}
+.bluffForm .lie input {
+  color: var(--ink);
+  border-color: var(--tone);
+}
+.match form > input + .full,
+.bluffForm > .full {
+  margin-top: 14px;
+}
+.nextTurn {
+  margin-top: 24px;
+}
+.pickAnother {
+  display: block;
+  margin: 10px auto 0;
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
