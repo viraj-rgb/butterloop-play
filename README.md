@@ -55,7 +55,11 @@ npm test         # in a second terminal, with the server running
 | [`main.jsx`](main.jsx), [`DuoMatch.jsx`](DuoMatch.jsx), [`TruthDare.jsx`](TruthDare.jsx) | The screens, in React |
 | [`decks/`](decks) | The cards |
 
-[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) has the scoring, privacy and hosting details. Ideas for cards and games are welcome as [issues](https://github.com/viraj-rgb/butterloop-play/issues). Third-party licences are in [Notices.txt](Notices.txt).
+[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) has the scoring, privacy and hosting details. Ideas for cards and games are welcome as [issues](https://github.com/viraj-rgb/butterloop-play/issues).
+
+## Licence
+
+[MIT](LICENSE). Third-party parts keep their own licences, see [Notices.txt](Notices.txt).
 
 ---
 
